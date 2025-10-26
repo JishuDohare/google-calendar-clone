@@ -1,0 +1,115 @@
+.appointment-modal {
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.form-section {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e8eaed;
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3c4043;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #3c4043;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.datetime-input,
+.duration-select,
+.location-input,
+.attendees-input,
+.frequency-select,
+.interval-input,
+.booking-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.datetime-input:focus,
+.duration-select:focus,
+.location-input:focus,
+.attendees-input:focus,
+.frequency-select:focus,
+.interval-input:focus,
+.booking-input:focus {
+  border-color: #4285f4;
+}
+
+.duration-select,
+.frequency-select {
+  cursor: pointer;
+}
+
+.interval-input,
+.booking-input {
+  text-align: center;
+}
+
+/* Dark mode styles */
+.dark .form-section {
+  border-bottom-color: #5f6368;
+}
+
+.dark .section-title {
+  color: #e8eaed;
+}
+
+.dark .checkbox-label {
+  color: #e8eaed;
+}
+
+.dark .datetime-input,
+.dark .duration-select,
+.dark .location-input,
+.dark .attendees-input,
+.dark .frequency-select,
+.dark .interval-input,
+.dark .booking-input {
+  background: #3c4043;
+  border-color: #5f6368;
+  color: #e8eaed;
+}
+
+.dark .datetime-input:focus,
+.dark .duration-select:focus,
+.dark .location-input:focus,
+.dark .attendees-input:focus,
+.dark .frequency-select:focus,
+.dark .interval-input:focus,
+.dark .booking-input:focus {
+  border-color: #4285f4;
+}

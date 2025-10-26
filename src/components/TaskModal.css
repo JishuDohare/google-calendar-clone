@@ -1,0 +1,207 @@
+.task-modal {
+  max-width: 500px;
+  width: 100%;
+}
+
+.modal-tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #5f6368;
+  background: #f8f9fa;
+  border: 1px solid #dadce0;
+}
+
+.tab.active {
+  background: #4285f4;
+  color: white;
+  border-color: #4285f4;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.input-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #3c4043;
+}
+
+.title-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-bottom: 2px solid #4285f4;
+  font-size: 16px;
+  font-weight: 500;
+  background: transparent;
+  outline: none;
+}
+
+.title-input::placeholder {
+  color: #5f6368;
+}
+
+.date-input,
+.priority-select,
+.category-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.date-input:focus,
+.priority-select:focus,
+.category-input:focus {
+  border-color: #4285f4;
+}
+
+.priority-select {
+  cursor: pointer;
+}
+
+.description-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.description-textarea:focus {
+  border-color: #4285f4;
+}
+
+.description-textarea::placeholder {
+  color: #5f6368;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e8eaed;
+}
+
+.cancel-btn {
+  padding: 8px 16px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  background: white;
+  color: #3c4043;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #f8f9fa;
+  border-color: #5f6368;
+}
+
+.save-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4285f4;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.save-btn:hover {
+  background: #3367d6;
+}
+
+.save-btn:disabled {
+  background: #dadce0;
+  color: #5f6368;
+  cursor: not-allowed;
+}
+
+/* Dark mode styles */
+.dark .tab {
+  background: #3c4043;
+  color: #e8eaed;
+  border-color: #5f6368;
+}
+
+.dark .tab.active {
+  background: #4285f4;
+  color: white;
+}
+
+.dark .input-label {
+  color: #e8eaed;
+}
+
+.dark .title-input {
+  color: #e8eaed;
+}
+
+.dark .title-input::placeholder {
+  color: #9aa0a6;
+}
+
+.dark .date-input,
+.dark .priority-select,
+.dark .category-input,
+.dark .description-textarea {
+  background: #3c4043;
+  border-color: #5f6368;
+  color: #e8eaed;
+}
+
+.dark .date-input:focus,
+.dark .priority-select:focus,
+.dark .category-input:focus,
+.dark .description-textarea:focus {
+  border-color: #4285f4;
+}
+
+.dark .description-textarea::placeholder {
+  color: #9aa0a6;
+}
+
+.dark .cancel-btn {
+  background: #3c4043;
+  border-color: #5f6368;
+  color: #e8eaed;
+}
+
+.dark .cancel-btn:hover {
+  background: #5f6368;
+}

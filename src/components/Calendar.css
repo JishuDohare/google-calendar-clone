@@ -1,0 +1,215 @@
+.calendar-container {
+  height: 100%;
+  background: white;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  transition: background-color 0.3s;
+}
+
+/* Hide the react-big-calendar toolbar */
+.calendar-container .rbc-toolbar {
+  display: none;
+}
+
+.calendar-container.dark {
+  background: #202124;
+}
+
+
+.custom-event {
+  padding: 2px 4px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.event-title {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.event-time {
+  font-size: 11px;
+  opacity: 0.9;
+  margin-top: 1px;
+}
+
+.task-priority {
+  font-size: 10px;
+  opacity: 0.8;
+  margin-top: 1px;
+  font-weight: 600;
+}
+
+/* Task-specific styles */
+.custom-event.task {
+  border-left: 3px solid;
+}
+
+.custom-event.task.high {
+  border-left-color: #ea4335;
+}
+
+.custom-event.task.medium {
+  border-left-color: #fbbc04;
+}
+
+.custom-event.task.low {
+  border-left-color: #34a853;
+}
+
+/* Appointment-specific styles */
+.custom-event.appointment {
+  border-left: 3px solid #9c27b0;
+}
+
+.custom-event.appointment.booked {
+  border-left-color: #ea4335;
+}
+
+.custom-event.appointment.available {
+  border-left-color: #34a853;
+}
+
+/* Override react-big-calendar styles */
+.rbc-calendar {
+  height: 100%;
+}
+
+.rbc-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 8px;
+  font-weight: 500;
+  color: #5f6368;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.calendar-container.dark .rbc-header {
+  background: #2d2e30;
+  border-bottom-color: #5f6368;
+  color: #9aa0a6;
+}
+
+.rbc-today {
+  background-color: #e8f0fe;
+}
+
+.calendar-container.dark .rbc-today {
+  background-color: #1a73e8;
+}
+
+.rbc-off-range-bg {
+  background: #f8f9fa;
+}
+
+.calendar-container.dark .rbc-off-range-bg {
+  background: #2d2e30;
+}
+
+.rbc-event {
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 2px 4px !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+}
+
+.rbc-event-content {
+  color: white !important;
+}
+
+.rbc-event-overlaps {
+  box-shadow: -1px 1px 5px 0px rgba(51, 51, 51, 0.5);
+}
+
+.rbc-event-continues-prior {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+.rbc-event-continues-after {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.rbc-event-continues-earlier {
+  border-top-left-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+}
+
+.rbc-event-continues-later {
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.rbc-time-view .rbc-header {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.rbc-time-view .rbc-events-container {
+  margin-right: 0;
+}
+
+.rbc-time-slot {
+  border-top: 1px solid #f0f0f0;
+}
+
+.rbc-timeslot-group {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.rbc-time-content {
+  border-top: 1px solid #e0e0e0;
+}
+
+.rbc-agenda-view table {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.rbc-agenda-view .rbc-agenda-date-cell {
+  background: #f8f9fa;
+  border-right: 1px solid #e0e0e0;
+  font-weight: 500;
+  color: #5f6368;
+}
+
+.rbc-agenda-view .rbc-agenda-time-cell {
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  color: #5f6368;
+}
+
+.rbc-agenda-view .rbc-agenda-event-cell {
+  background: white;
+  padding: 8px 12px;
+}
+
+.rbc-popup {
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: white;
+  padding: 12px;
+  max-width: 300px;
+}
+
+.rbc-popup .rbc-event {
+  background: transparent !important;
+  color: #3c4043 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.rbc-popup .rbc-event-content {
+  color: #3c4043 !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
